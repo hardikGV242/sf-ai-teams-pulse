@@ -1,0 +1,35 @@
+name: Daily SF & AI Teams Newsletter
+
+on:
+  schedule:
+    - cron: '0 4 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  send-digest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Curate with Gemini and post to Teams
+        env:
+          TEAMS_WEBHOOK_URL: ${{ secrets.TEAMS_WEBHOOK_URL }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python bot.py
+
+      - name: Save posted article history
+        run: |
+          git config user.name "SF-Pulse-Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add history.json
+          git diff --staged --quiet || git commit -m "chore: update posted history"
+          git push
