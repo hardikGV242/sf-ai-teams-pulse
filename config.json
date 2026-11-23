@@ -1,0 +1,16 @@
+{
+  "newsletter_title": "⚡ SF & AI Daily Pulse",
+  "gemini_model": "gemini-3.5-flash-lite",
+  "max_stories": 4,
+  "sf_feeds": [
+    { "name": "Salesforce Developers", "url": "https://developer.salesforce.com/blogs/feed" },
+    { "name": "Salesforce Ben", "url": "https://www.salesforceben.com/feed/" },
+    { "name": "Automation Champion", "url": "https://automationchampion.com/feed" },
+    { "name": "Salesforce Engineering", "url": "https://engineering.salesforce.com/feed" }
+  ],
+  "ai_feeds": [
+    { "name": "TechCrunch AI", "url": "https://techcrunch.com/category/artificial-intelligence/feed/" }
+  ],
+  "use_hackernews_ai": true,
+  "feedback_link": "https://forms.office.com/"
+}
