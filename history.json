@@ -69,6 +69,26 @@
       "url": "https://engineering.salesforce.com/how-ai-slashed-600-test-failure-triage-from-days-to-90-minutes/",
       "title": "How AI Slashed 600-Test-Failure Triage From Days to 90 Minutes",
       "date": "27 Nov 2026"
+    },
+    {
+      "url": "https://www.salesforceben.com/salesforce-disables-conga-integrations-after-suspicious-activity/",
+      "title": "Salesforce Disables Conga Integrations Following Suspicious Activity",
+      "date": "30 Nov 2026"
+    },
+    {
+      "url": "https://www.salesforceben.com/kill-hardcoded-value-mappings-with-global-flow-resources-in-salesforce/",
+      "title": "Kill Hardcoded Value Mappings With Global Flow Resources",
+      "date": "30 Nov 2026"
+    },
+    {
+      "url": "https://www.salesforceben.com/what-happens-to-salesforce-if-rsa-2048-encryption-has-been-cracked/",
+      "title": "Evaluating the Rumored Crack of RSA-2048 Encryption",
+      "date": "30 Nov 2026"
+    },
+    {
+      "url": "https://engineering.salesforce.com/supercharging-ai-agents-build-a-git-based-engineering-knowledge-framework-in-20-minutes/",
+      "title": "Supercharging AI Agents with Git-Based Knowledge Frameworks",
+      "date": "30 Nov 2026"
     }
   ]
 }
