@@ -124,6 +124,21 @@
       "url": "https://engineering.salesforce.com/how-mulesoft-rebuilt-a-live-observability-platform-while-migrating-39-petabytes-of-customer-data/",
       "title": "MuleSoft Rebuilds Live Observability for 39 Petabytes",
       "date": "03 Dec 2026"
+    },
+    {
+      "url": "https://www.salesforceben.com/salesforce-finally-confirms-new-agent-and-mcp-pricing/",
+      "title": "Salesforce Confirms Agent and MCP Pricing Model",
+      "date": "04 Dec 2026"
+    },
+    {
+      "url": "https://engineering.salesforce.com/embracing-ai-how-writing-less-code-accelerated-engineering-by-10x/",
+      "title": "Accelerating Engineering 10x Through Writing Less Code",
+      "date": "04 Dec 2026"
+    },
+    {
+      "url": "https://engineering.salesforce.com/operationalizing-slos-with-ai-service-degradation-detection-in-under-5-minutes/",
+      "title": "Operationalizing SLOs with AI for Rapid Degradation Detection",
+      "date": "04 Dec 2026"
     }
   ]
 }
